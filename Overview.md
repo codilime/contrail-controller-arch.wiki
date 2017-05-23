@@ -1,3 +1,13 @@
+# Contrail Controller
+
+Contrail Controller is a logical component. In fact, it's a distributed system consisting of many nodes, most importantly:
+
+* Config nodes. These nodes expose a REST API used by various applications to configure Contrail resources. Contrail's web client communicates with it, and so does Docker Network Driver. Config information is eventually propagated to Control nodes.
+* Control nodes, responsible for interacting with vRouter Agent via XMPP protocol. These interactions include inserting forwarding rules and flows and sending packets for further analysis.
+* Analytics nodes, which collect high volume information using Sandesh binary protocol.
+
+vRouter Agent mainly interacts with Control and Analytics nodes, while Docker network driver interacts with Config nodes. 
+
 # Compute Node
 
 Compute Node is a Contrail component. It's a hypervisor that is able to spawn VMs or containers. Every compute node must have an instance of vRouter Agent running.

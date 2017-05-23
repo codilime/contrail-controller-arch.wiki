@@ -14,6 +14,6 @@ vRouter Agent is a Contrail agent that runs in userspace on a compute node. It h
 
 * it communicates with Contrail Controller via XMPP protocol. Controller will inject rules and flows into the agent so that it enacts it's routing policies and implements network virtualization,
 exposes an API for the hypervisor, that is used for registering newly created virtual machines or containers. This * is most notably used in Contrail-OpenStack integration, where Nova-Agent informs vRouter Agent whenever a new VM is spawned. On Windows, the API is exposed over a named pipe.
-* communicates with the Forwarding Extension (three communication channels in total). Since vRouter Agent is a control plane component, it must inject all low level information like next hops, virtual interface information, routes and flows into the datapath component (the Forwarding Extension). See Agent-Extensioncommunication
+* communicates with the Forwarding Extension (three communication channels in total). Since vRouter Agent is a control plane component, it must inject all low level information like next hops, virtual interface information, routes and flows into the datapath component (the Forwarding Extension).
 * sometimes forwards packets from Forwarding Extension to Contrail Controller
 * sometimes injects packets sent from Contrail Controller into the Forwarding Extension
